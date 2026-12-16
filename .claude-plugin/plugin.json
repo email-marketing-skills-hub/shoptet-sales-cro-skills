@@ -1,0 +1,24 @@
+{
+  "name": "shoptet-sales-cro-skills",
+  "displayName": "Shoptet Sales & CRO Skills - Automations.app",
+  "version": "1.0.0",
+  "description": "Ten Shoptet skills for storefront audits, product variants, checkout and shipping, coupon profitability, opt-in capture, lifecycle email, Multishop, shopping feeds, and conversion testing. Poptin’s add-on is optional for relevant signup workflows.",
+  "author": {
+    "name": "Automations.app",
+    "url": "https://automations.app/"
+  },
+  "homepage": "https://automations.app/",
+  "supportUrl": "https://help.poptin.com/en/",
+  "license": "MIT",
+  "icon": "./.claude-plugin/icon.png",
+  "keywords": [
+    "shoptet",
+    "ecommerce",
+    "cro",
+    "conversion-rate-optimization",
+    "checkout",
+    "multishop",
+    "poptin",
+    "email-marketing"
+  ]
+}
